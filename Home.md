@@ -3,7 +3,7 @@ Welcome to the SplitStreamrBackend wiki!
 # WebSocket Messages
 Below is a list of WebSocket messages and their potential responses.
 
-## Message: 'new session'
+## Message: `'new session'`
 Creates a new session with the user who created it marked as the leader.
 
 The message should be in the format of:
@@ -21,7 +21,7 @@ In the case of a session being created successfully, the server replies:
 
 Where session is the session created.
 
-## Message: 'join session'
+## Message: `'join session'`
 Joins an active session. 
 
 The message should be in the format of:
